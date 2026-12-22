@@ -1,0 +1,38 @@
+{
+  "name": "ghostimport",
+  "version": "0.1.0",
+  "description": "Find imports of packages and files that do not exist: names an AI made up, undeclared dependencies, missing files, wrong case.",
+  "type": "module",
+  "bin": {
+    "ghostimport": "bin/ghostimport.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "cli",
+    "imports",
+    "dependencies",
+    "hallucination",
+    "slopsquatting",
+    "supply-chain",
+    "npm",
+    "pypi"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/ghostimport.git"
+  }
+}
